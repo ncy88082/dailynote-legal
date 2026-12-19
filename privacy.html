@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>晴雨簿 隱私權政策</title>
+<style>
+:root{--bg:#fff;--fg:#1f2328;--muted:#59636e;--line:#d1d9e0;--head:#f6f8fa;--link:#1a73e8}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--muted:#9198a1;--line:#3d444d;--head:#161b22;--link:#6ea8fe}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 -apple-system,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:1.7rem;margin:0 0 4px}
+h2{font-size:1.2rem;margin:2em 0 .6em;padding-bottom:.3em;border-bottom:1px solid var(--line)}
+h3{font-size:1.05rem;margin:1.4em 0 .4em}
+.date{color:var(--muted);font-size:.9rem}
+a{color:var(--link)}
+ul{padding-left:1.3em}
+nav{margin-top:3em;padding-top:1em;border-top:1px solid var(--line);font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+<h1>晴雨簿 隱私權政策</h1>
+<p class="date">發行者：甘蕉工作室<br>適用版本：晴雨簿 1.0.0（iOS 與 Android）<br>生效日期：2026-12-20</p>
+<p>晴雨簿是一個只在你手機上運作的每日小記。我們把它設計成「不需要知道你是誰」：沒有帳號、不用登入，也沒有任何伺服器在收你的資料。</p>
+<h2>1. 資料存在哪裡</h2>
+<ul>
+<li>你寫下的心情、低潮日、身體感受、想問的事、提醒清單、安全計畫和信任的人，都只存在<strong>這支手機</strong>裡的資料庫。</li>
+<li>這個資料庫用 <strong>SQLCipher</strong> 加密；加密金鑰由系統的安全儲存區保管（iPhone 的 Keychain、Android 的 Keystore，透過 expo-secure-store），設定為只能在這支裝置、解鎖時使用。</li>
+<li>App 鎖的設定與密碼檢查值（不是密碼本身）、主題選擇和每日提醒的時間，存在系統的安全儲存區。</li>
+<li>1.0.0 版<strong>沒有帳號</strong>，也<strong>不會把任何資料上傳到雲端或伺服器</strong>（我們沒有架設任何收資料的伺服器）。</li>
+<li>Android 版已關閉系統的 App 資料備份。iPhone 的裝置備份（iCloud 或電腦備份）是否包含 App 的檔案由 iOS 決定；資料庫即使被備份也是加密狀態，而金鑰只能在原本這支裝置使用。</li>
+</ul>
+<h2>2. 位置</h2>
+<ul>
+<li>只有在你打開「附近診所」並允許時，才會讀取目前位置，而且只在 App 使用中讀取（不會在背景讀取）。</li>
+<li>位置<strong>只在手機上</strong>用來依距離排列診所，<strong>不會儲存，也不會傳出去</strong>。</li>
+<li>沒有開啟位置也沒關係，可以改選縣市和區域。</li>
+<li>診所清單是隨 App 一起安裝的健保署開放資料，查看清單不需要連網。你按「導航」時，會打開手機的地圖 App，帶過去的是診所的位置，不是你的位置。</li>
+</ul>
+<h2>3. 鼓勵庫的照片和影片</h2>
+<ul>
+<li>你從相簿選的照片或影片，會另外複製一份存在晴雨簿自己的資料夾裡，<strong>只在這支手機上，不會上傳</strong>。</li>
+<li>晴雨簿只會用到你在系統選擇畫面中選的檔案。</li>
+<li>這些照片和影片放在 App 專屬的資料夾中，沒有再另外加密（文字紀錄才在加密資料庫裡）。</li>
+</ul>
+<h2>4. 提醒通知</h2>
+<ul>
+<li>提醒是手機上的<strong>本機通知</strong>，不經過任何推播伺服器。</li>
+<li>鎖定畫面上顯示的通知文字永遠只有「<strong>該記一下了</strong>」，不會出現你自己輸入的提醒名稱或任何紀錄內容。</li>
+</ul>
+<h2>5. 沒有廣告、沒有追蹤</h2>
+<ul>
+<li>晴雨簿<strong>沒有廣告</strong>，也<strong>沒有</strong>任何分析、追蹤、當機回報或廣告 SDK。</li>
+<li>Android 版移除了廣告識別碼權限；我們不做跨 App 追蹤。</li>
+</ul>
+<h2>6. 匯出與分享：只有你按了才會發生</h2>
+<ul>
+<li>「匯出我的資料」會產生一個包含你所有文字紀錄的檔案（這個檔案<strong>沒有加密</strong>；照片和影片不會放進去，只列出檔名），再由你自己選擇存到哪裡或傳給誰。</li>
+<li>「一頁整理」可以產生 PDF 或列印，同樣由你決定要不要分享、分享給誰。</li>
+<li>「需要幫忙」與「附近診所」的電話，只會打開手機的撥號畫面，由你按下撥出。App 不會自動撥號，也不會通知任何人。</li>
+<li>檔案一旦由你傳出去，就依你選擇的對象或服務的規則處理。</li>
+</ul>
+<h2>7. 刪除全部資料</h2>
+<p>在「設定」裡的「刪除所有資料」，輸入「刪除」確認後，會從這支手機移除：</p>
+<ul>
+<li>心情、低潮日、身體感受和想問的事</li>
+<li>提醒清單和所有已排定的提醒</li>
+<li>安全計畫和信任的人</li>
+<li>鼓勵庫的文字、照片和影片</li>
+<li>App 鎖的密碼與設定，以及主題選擇</li>
+<li>加密資料庫與它的金鑰</li>
+</ul>
+<p>刪除後無法復原，建議先匯出。</p>
+<h2>8. 這不是醫療器材</h2>
+<p>晴雨簿是記錄生活與心情的工具，不是醫療器材，也不會替你做任何醫療判斷。<strong>不能取代專業醫療</strong>；身體或心裡不舒服時，請找專業人員。</p>
+<h2>9. 需要幫忙時</h2>
+<p>App 裡「需要幫忙」頁面列出的電話（台灣）：</p>
+<ul>
+<li>1925 安心專線（24 小時，免費）</li>
+<li>1995 生命線（24 小時）</li>
+<li>1980 張老師（週一到週六 9:00–12:00、14:00–17:00、18:00–21:30；週日 9:00–12:00、14:00–17:00）</li>
+<li>110 報案（緊急狀況，24 小時）</li>
+<li>119 消防、救護（緊急狀況，24 小時）</li>
+</ul>
+<h2>10. 兒童</h2>
+<p>晴雨簿不是為兒童設計的；我們不蒐集任何人的個人資料。</p>
+<h2>11. 政策變更</h2>
+<p>如果之後的版本加入新功能（例如需要付費的雲端備份），會在功能上線前更新這份政策與生效日期，而且只有你自己開啟時才會啟用。</p>
+<h2>12. 聯絡我們</h2>
+<p>甘蕉工作室　<a href="mailto:support@odit.store">support@odit.store</a></p>
+<nav><a href="index.html">晴雨簿</a>　·　<a href="support.html">支援</a></nav>
+</main>
+</body>
+</html>
